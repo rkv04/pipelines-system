@@ -50,6 +50,7 @@
 - Node.js 24+
 - PostgreSQL 18+ (поднимается в Docker)
 - Docker и Docker Compose
+- Firejail
 
 ```bash
 git clone https://github.com/rkv04/pipelines-system.git
