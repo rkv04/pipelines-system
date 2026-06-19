@@ -1,0 +1,15 @@
+node_modules/
+dist/
+tmp/
+tests/
+uploads/
+public/
+
+.env
+.env.*
+!.env.example
+
+npm-debug.log*
+.eslintcache
+
+.DS_Store
